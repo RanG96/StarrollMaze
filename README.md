@@ -1,7 +1,7 @@
 # Starroll Maze · 迷宫走珠
 
 <p align="center">
-  <img src="doc/img/poster.jpg" width="300" alt="Starroll Maze — tilt into a little adventure">
+  <img src="doc/img/hero.jpg" width="520" alt="Starroll Maze — tilt into a little adventure">
 </p>
 
 <p align="center">
