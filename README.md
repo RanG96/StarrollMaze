@@ -1,6 +1,34 @@
-# Starroll Maze
+# Starroll Maze · 迷宫走珠
 
-一个面向空间感知与手眼协调练习的原生 iPhone / iPad 走珠迷宫。iOS / iPadOS 17 起，无第三方依赖。
+<p align="center">
+  <img src="doc/img/poster.jpg" width="300" alt="Starroll Maze — tilt into a little adventure">
+</p>
+
+## About (English)
+
+**Starroll Maze** is a native iPhone / iPad tilt-marble game for practicing spatial awareness and hand-eye coordination. Hold your phone with both hands, tilt gently, and roll the marble through the maze to the star — or drag it directly on the board. There is no timer to beat you and no lives to lose: just balance, momentum and one clean route.
+
+- **12 hand-illustrated levels** across six themes — Animal Town, Candy Land, Forest, Ocean, Cloud Castle and Space — plus endless random mazes in three difficulties.
+- **Real toy-counter feel**: springs, one-way portals, gates with keys, tunnels, slopes, ice, mud, conveyor strips, whirlpools and crumbling cloud bridges, each theme with its own mix.
+- **Tilt control you can tune** (0.5–2.5×), with level calibration; original piano soundtrack and gentle haptics, all optional.
+- **Private by design**: no accounts, no ads, no network requests, no data collection. iOS / iPadOS 17+, Swift + SpriteKit, zero third-party dependencies.
+
+| Menu | Gameplay | Adventure Map |
+| :---: | :---: | :---: |
+| <img src="doc/img/01-menu.png" width="200" alt="Main menu"> | <img src="doc/img/02-easy-gameplay.png" width="200" alt="Gameplay"> | <img src="doc/img/03-levels.png" width="200" alt="Level select"> |
+
+## 中文简介
+
+**迷宫走珠** 是一款面向空间感知与手眼协调练习的原生 iPhone / iPad 倾斜走珠迷宫游戏。双手握持设备，轻轻倾斜让滚珠穿过迷宫抵达星星终点，也可以直接在盘面上按住拖动。没有倒计时压力、没有生命值惩罚，只有平衡、惯性和一条属于你的路线。
+
+- **12 个手绘插画关卡**，六大主题：动物小镇、糖果乐园、森林探险、海底世界、云朵城堡、太空乐园；另有三种难度的无限随机迷宫。
+- **真实玩具盘面手感**：弹簧、单向传送门、钥匙开关门、隧道、坡道、冰面、泥地、加速带、漩涡、会塌的云桥，每个主题有自己的机关组合。
+- **可调倾斜灵敏度**（0.5–2.5×）与水平校准；原创钢琴配乐和柔和震动反馈，均可关闭。
+- **注重隐私**：无账号、无广告、无网络请求、不采集数据。iOS / iPadOS 17 起，Swift + SpriteKit，无第三方依赖。
+
+以下为开发与技术文档（中文）。
+
+---
 
 ## 运行
 
