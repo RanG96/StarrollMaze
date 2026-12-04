@@ -1,0 +1,283 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04200CFFD12D083534B07BB1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 09E0A5375392689E8360E370 /* Assets.xcassets */; };
+		1814858165990F581A04B5CF /* MazeScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11E186C02D05BCE2B2871A0 /* MazeScene.swift */; };
+		2798AB9AD21FD276D9ED2FF3 /* Audio/SoftTap.wav in Resources */ = {isa = PBXBuildFile; fileRef = 3758EAAEEE9973BD3CB75C3A /* Audio/SoftTap.wav */; };
+		2F1753D57800699BA23061F3 /* GameModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D730A9C1E8217E17B34C6414 /* GameModel.swift */; };
+		567093EAED8613E6C4898338 /* MusicPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5139F9131C75C28FEC9439 /* MusicPlayer.swift */; };
+		A8101C22B8D94832A9D04711 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A8101C22B8D94832A9D04710 /* Localizable.strings */; };
+		A8101C22B8D94832A9D04713 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A8101C22B8D94832A9D04712 /* InfoPlist.strings */; };
+		B0E6125B4750E698AA7BE8C3 /* Audio/LittleWin.wav in Resources */ = {isa = PBXBuildFile; fileRef = 975CD470ABCC449AE229F4E5 /* Audio/LittleWin.wav */; };
+		BD3F0B1765118DB1D2548CB2 /* Maze.swift in Sources */ = {isa = PBXBuildFile; fileRef = C29172458D8ECB487BFFFB1C /* Maze.swift */; };
+		C0FFEE0000000000000000A1 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0FFEE0000000000000000A2 /* Palette.swift */; };
+		DB6F3396DE2458F200E6644E /* Audio/BubbleSteps.wav in Resources */ = {isa = PBXBuildFile; fileRef = EDB20FC640577D3D320900A5 /* Audio/BubbleSteps.wav */; };
+		E11030640FCC0E9D6783BF78 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBAD30DB9EA26ED3AACE1176 /* ContentView.swift */; };
+		E4E806F1631AD388B80CB3E1 /* MazeLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DE79980E00D246D43BE9B86 /* MazeLevel.swift */; };
+		F1A347D95155DCFF9C9B26E9 /* MazeTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49723722AA6EE9BCF9D35A60 /* MazeTheme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0112DAE3F84CB4DF5179BE01 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		09E0A5375392689E8360E370 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3758EAAEEE9973BD3CB75C3A /* Audio/SoftTap.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Audio/SoftTap.wav; sourceTree = "<group>"; };
+		38A007151ABE87CC01A5B6E9 /* BalanceMaze.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = BalanceMaze.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		49723722AA6EE9BCF9D35A60 /* MazeTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MazeTheme.swift; sourceTree = "<group>"; };
+		975CD470ABCC449AE229F4E5 /* Audio/LittleWin.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Audio/LittleWin.wav; sourceTree = "<group>"; };
+		9DE79980E00D246D43BE9B86 /* MazeLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MazeLevel.swift; sourceTree = "<group>"; };
+		A11E186C02D05BCE2B2871A0 /* MazeScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MazeScene.swift; sourceTree = "<group>"; };
+		A8101C22B8D94832A9D04714 /* en */ = {isa = PBXFileReference; lastKnownFileType = text; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		A8101C22B8D94832A9D04715 /* zh_CN */ = {isa = PBXFileReference; lastKnownFileType = text; name = zh_CN; path = zh_CN.lproj/Localizable.strings; sourceTree = "<group>"; };
+		A8101C22B8D94832A9D04716 /* en */ = {isa = PBXFileReference; lastKnownFileType = text; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		A8101C22B8D94832A9D04717 /* zh_CN */ = {isa = PBXFileReference; lastKnownFileType = text; name = zh_CN; path = zh_CN.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		BBAD30DB9EA26ED3AACE1176 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C0FFEE0000000000000000A2 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		C29172458D8ECB487BFFFB1C /* Maze.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Maze.swift; sourceTree = "<group>"; };
+		D730A9C1E8217E17B34C6414 /* GameModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModel.swift; sourceTree = "<group>"; };
+		EDB20FC640577D3D320900A5 /* Audio/BubbleSteps.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Audio/BubbleSteps.wav; sourceTree = "<group>"; };
+		FA5139F9131C75C28FEC9439 /* MusicPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicPlayer.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7561BFB015D8F536760CB671 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		325F10A6957A34D66CB8C0E4 = {
+			isa = PBXGroup;
+			children = (
+				3A2A88DEEFF3D1D23E496597 /* BalanceMaze */,
+				FBDC4F23F93125BBEEAE800C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3A2A88DEEFF3D1D23E496597 /* BalanceMaze */ = {
+			isa = PBXGroup;
+			children = (
+				9DE79980E00D246D43BE9B86 /* MazeLevel.swift */,
+				FA5139F9131C75C28FEC9439 /* MusicPlayer.swift */,
+				EDB20FC640577D3D320900A5 /* Audio/BubbleSteps.wav */,
+				49723722AA6EE9BCF9D35A60 /* MazeTheme.swift */,
+				3758EAAEEE9973BD3CB75C3A /* Audio/SoftTap.wav */,
+				975CD470ABCC449AE229F4E5 /* Audio/LittleWin.wav */,
+				09E0A5375392689E8360E370 /* Assets.xcassets */,
+				BBAD30DB9EA26ED3AACE1176 /* ContentView.swift */,
+				D730A9C1E8217E17B34C6414 /* GameModel.swift */,
+				C29172458D8ECB487BFFFB1C /* Maze.swift */,
+				A11E186C02D05BCE2B2871A0 /* MazeScene.swift */,
+				C0FFEE0000000000000000A2 /* Palette.swift */,
+				0112DAE3F84CB4DF5179BE01 /* Info.plist */,
+				A8101C22B8D94832A9D04710 /* Localizable.strings */,
+				A8101C22B8D94832A9D04712 /* InfoPlist.strings */,
+			);
+			path = BalanceMaze;
+			sourceTree = "<group>";
+		};
+		FBDC4F23F93125BBEEAE800C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				38A007151ABE87CC01A5B6E9 /* BalanceMaze.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E8A3AD980EC179856012B7E /* BalanceMaze */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C57128001CE614BF8549D6BB /* Build configuration list for PBXNativeTarget "BalanceMaze" */;
+			buildPhases = (
+				BCE16DD0260827ECF338C787 /* Sources */,
+				7561BFB015D8F536760CB671 /* Frameworks */,
+				0189424A5A60FED329FA868E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BalanceMaze;
+			productName = BalanceMaze;
+			productReference = 38A007151ABE87CC01A5B6E9 /* BalanceMaze.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		98F54143AB4E86B28C3AFEE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 862894B703A6DEDF96A9DD6C /* Build configuration list for PBXProject "BalanceMaze" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				en,
+				Base,
+			);
+			mainGroup = 325F10A6957A34D66CB8C0E4;
+			productRefGroup = FBDC4F23F93125BBEEAE800C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E8A3AD980EC179856012B7E /* BalanceMaze */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0189424A5A60FED329FA868E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB6F3396DE2458F200E6644E /* Audio/BubbleSteps.wav in Resources */,
+				2798AB9AD21FD276D9ED2FF3 /* Audio/SoftTap.wav in Resources */,
+				B0E6125B4750E698AA7BE8C3 /* Audio/LittleWin.wav in Resources */,
+				A8101C22B8D94832A9D04711 /* Localizable.strings in Resources */,
+				A8101C22B8D94832A9D04713 /* InfoPlist.strings in Resources */,
+				04200CFFD12D083534B07BB1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BCE16DD0260827ECF338C787 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4E806F1631AD388B80CB3E1 /* MazeLevel.swift in Sources */,
+				567093EAED8613E6C4898338 /* MusicPlayer.swift in Sources */,
+				F1A347D95155DCFF9C9B26E9 /* MazeTheme.swift in Sources */,
+				E11030640FCC0E9D6783BF78 /* ContentView.swift in Sources */,
+				2F1753D57800699BA23061F3 /* GameModel.swift in Sources */,
+				BD3F0B1765118DB1D2548CB2 /* Maze.swift in Sources */,
+				1814858165990F581A04B5CF /* MazeScene.swift in Sources */,
+				C0FFEE0000000000000000A1 /* Palette.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		A8101C22B8D94832A9D04710 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A8101C22B8D94832A9D04714 /* en */,
+				A8101C22B8D94832A9D04715 /* zh_CN */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		A8101C22B8D94832A9D04712 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A8101C22B8D94832A9D04716 /* en */,
+				A8101C22B8D94832A9D04717 /* zh_CN */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		639A7CA24D39909E713B47F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F3VR68GY3Y;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BalanceMaze/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "迷宫走珠";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.zhangjian.BalanceMaze;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7082CC0B6FC1282FCEABD07A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = F3VR68GY3Y;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BalanceMaze/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "迷宫走珠";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.zhangjian.BalanceMaze;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		89E1FD6268CC0F221A2BE178 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E6DE6C99132752C914FEF632 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		862894B703A6DEDF96A9DD6C /* Build configuration list for PBXProject "BalanceMaze" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89E1FD6268CC0F221A2BE178 /* Debug */,
+				E6DE6C99132752C914FEF632 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C57128001CE614BF8549D6BB /* Build configuration list for PBXNativeTarget "BalanceMaze" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7082CC0B6FC1282FCEABD07A /* Debug */,
+				639A7CA24D39909E713B47F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0 /* Project object */;
+}

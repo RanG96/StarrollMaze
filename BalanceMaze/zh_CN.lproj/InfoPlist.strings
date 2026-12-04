@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Starroll Maze";
+"CFBundleName" = "Starroll Maze";
+"NSMotionUsageDescription" = "使用设备倾斜方向控制迷宫中的滚珠。";
