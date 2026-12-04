@@ -5,8 +5,12 @@
 </p>
 
 <p align="center">
-  🎮 Now on the App Store — search <b>“Balance Maze”</b> or <b>“迷宫走珠”</b> to play on iPhone and iPad.<br>
-  现已上架 App Store，搜索 <b>「迷宫走珠」</b> 或 <b>“Balance Maze”</b> 即可下载游玩。
+  <a href="https://apps.apple.com/app/id6826287974"><img src="doc/img/appstore-badge.svg" alt="Download on the App Store" height="60" /></a>
+</p>
+
+<p align="center">
+  🎮 Now live on the App Store (free) — search <b>“Starroll Maze” / “Balance Maze”</b> to play on iPhone and iPad.<br>
+  现已上架 App Store（免费），搜索 <b>「迷宫走珠」</b> 即可下载游玩。
 </p>
 
 ## About (English)
@@ -141,7 +145,7 @@ swiftc -module-cache-path /tmp/migong-module-cache BalanceMaze/Maze.swift Balanc
 
 `python3 Tests/run_motion_checks.py` 在 Mac 上执行实际重力转换代码，覆盖四种界面朝向的 16 个倾斜方向用例，防止横屏控制反向。
 
-运动方向、校准舒适度、滚动手感、音乐听感与触感反馈需要在真机确认。本轮只做编译与不依赖模拟器的核心检查，未运行模拟器。游戏已上架 App Store，可搜索「迷宫走珠」或 “Balance Maze” 下载游玩。
+运动方向、校准舒适度、滚动手感、音乐听感与触感反馈需要在真机确认。本轮只做编译与不依赖模拟器的核心检查，未运行模拟器。游戏已上架 App Store（免费，分类：教育）：<https://apps.apple.com/app/id6826287974>，可搜索「迷宫走珠」下载游玩；当前商店英文名仍为 Starroll Maze，App 内显示名为迷宫走珠。
 
 ## 探索与星级
 
